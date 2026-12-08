@@ -1,2 +1,2 @@
 # hello-word
-Primo repository di pratica per il flusso di lavoro GitHub.
+Esercizio APP4 Ex:1
